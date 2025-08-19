@@ -132,12 +132,12 @@ const Page = () => {
     <div className="p-6 max-w-4xl mx-auto text-gray-200">
       {/* Header */}
       <div className="flex justify-between items-center mb-4">
-        <h1 className="text-2xl font-bold text-blue-400">Typing Speed Test</h1>
+        <h1 className="text-sm md:text-xl font-bold text-blue-400">Typing Speed Test</h1>
         <div className="flex gap-4 items-center">
           <p className="font-semibold">{Time}s</p>
           <button
             onClick={assignParagraph}
-            className="bg-gray-900 rounded-xl px-5 py-2 font-semibold text-sm border border-gray-700 hover:bg-gray-700 transition"
+            className="bg-gray-900 rounded-xl px-5 py-2 font-semibold text-xs md:text-sm border border-gray-700 hover:bg-gray-700 transition"
           >
             New Test
           </button>
